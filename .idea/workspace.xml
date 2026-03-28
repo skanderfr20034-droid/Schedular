@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c311d870-a920-415d-9435-9a3b7c8db254" name="Changes" comment="adding all functionalities remained forntend">
+      <change afterPath="$PROJECT_DIR$/.idea/SchedularTransformerV.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_3_28_2026_5_32_PM_[Changes]/shelved.patch" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_3_28_2026_5_32_PM__Changes_.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/postcss.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/public/vite.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/schedulertransformer.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/App.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/AppRouter.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/Layout.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/ProtectedRoute.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/PublicRoute.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/Sidebar.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/Topbar.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/ui/ConfirmDialog.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/ui/IconBtn.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/ui/PriorityBadge.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/ui/ProgressBar.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/ui/SatBar.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/ui/Section.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/ui/StatusBadge.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/components/ui/Table.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/context/AuthContext.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/counter.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/data/demandes.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/data/emplois.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/data/navItems.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/data/negociations.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/data/statCards.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/index.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/javascript.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/lib/api.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/lib/negotiationHelpers.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/main.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/ChangePassword.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/Dashboard.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/Login.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/NegotiationDetails.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/NegotiationOngoing.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/NegotiationsHistory.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/Placeholder.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/Profile.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/Signup.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/pages/Timetables.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/router/index.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/src/styles/statusStyles.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/tailwind.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FrontEnd/vite.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/API_DOCUMENTATION.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/ARCHITECTURE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/IMPLEMENTATION_SUMMARY.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/POSTMAN_QUICK_CHECKLIST.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/POSTMAN_TESTING_GUIDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/QUICKSTART.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/SchedulingTransformer_API_Postman.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/api/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/best_model.pth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/data_generator/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/data_generator/scenario_generator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/examples/example_api.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/examples/example_run.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/examples/example_training.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/model/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/model/attention.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/model/scheduler_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/model/transformer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/negotiation_report/attention_round_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/negotiation_report/attention_round_2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/negotiation_report/attention_round_3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/negotiation_report/full_report.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/negotiation_report/satisfaction_convergence.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/negotiation_report/slot_probabilities.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/trained_model.pth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/training/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/training/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/training_history.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/utils/satisfaction.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Transformer/utils/visualization.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="SYNC" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;TheJeyB&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/skanderfr20034-droid/Schedular.git&quot;,
+    &quot;accountId&quot;: &quot;b43798a8-749c-4219-819a-a1c121697203&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3BXDAmHXClSnzha1TrHHkpirnIZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/TheJeyB/Downloads/SchedularTransformerV&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c311d870-a920-415d-9435-9a3b7c8db254" name="Changes" comment="" />
+      <created>1774626383120</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774626383120</updated>
+      <workItem from="1774626387183" duration="5247000" />
+      <workItem from="1774699587124" duration="1020000" />
+      <workItem from="1774700935240" duration="464000" />
+      <workItem from="1774701448188" duration="41000" />
+      <workItem from="1774701523513" duration="62000" />
+      <workItem from="1774705201020" duration="548000" />
+      <workItem from="1774705779495" duration="1221000" />
+      <workItem from="1774717332816" duration="581000" />
+    </task>
+    <task id="LOCAL-00001" summary="Initial Commit">
+      <option name="closed" value="true" />
+      <created>1774626502644</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1774626502644</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Initial Commit">
+      <option name="closed" value="true" />
+      <created>1774699736245</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1774699736245</updated>
+    </task>
+    <task id="LOCAL-00003" summary="adding all functionalities remained forntend">
+      <option name="closed" value="true" />
+      <created>1774715597237</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1774715597238</updated>
+    </task>
+    <task id="LOCAL-00004" summary="adding all functionalities remained forntend">
+      <option name="closed" value="true" />
+      <created>1774717069056</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1774717069056</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial Commit" />
+    <MESSAGE value="adding all functionalities remained forntend" />
+    <option name="LAST_COMMIT_MESSAGE" value="adding all functionalities remained forntend" />
+  </component>
+</project>
